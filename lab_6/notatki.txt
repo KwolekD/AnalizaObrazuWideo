@@ -1,0 +1,13 @@
+trzeba douczyć model na szachach
+można dokalibrowac hiperparametry uczenia ale u niego działało, powinny wyjść rozsądne wyniki 0,9 0,8
+nie na ocene
+
+
+1 spada map gdzie to widać itp
+
+2 patrzymy co wychodzi z etapów propozycji rejonów i przebadamy progiem mns mms ? 
+zwróc uwage na liczbe propozycji i na co to wpływać - czas obliczeń, możemy coś zgubić, 
+przypomniec recall i precision
+to nie b edzie działąć tylko tak że na obrazie będzie jednorodnie mniej lub więcej propozycji
+opisać rozkład tych propozycji na obrazie
+propozycje nie będą maleć tak samo!!!
